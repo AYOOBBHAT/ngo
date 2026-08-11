@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F3EE"/>
+      <stop offset="100%" stop-color="#E4EEE7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="1040" cy="120" r="180" fill="#3A5F4A" fill-opacity="0.08"/>
+  <circle cx="160" cy="520" r="220" fill="#B08968" fill-opacity="0.08"/>
+  <rect x="72" y="72" width="64" height="64" rx="18" fill="#3A5F4A"/>
+  <path d="M104 88c0 10-7 16-15 19 8 3 15 9 15 19 0-10 7-16 15-19-8-3-15-9-15-19Z" fill="#F6F3EE"/>
+  <text x="72" y="230" font-family="Georgia, 'Times New Roman', serif" font-size="56" fill="#161616">Syeda Memorial</text>
+  <text x="72" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="56" fill="#3A5F4A">Charitable Health Foundation</text>
+  <text x="72" y="380" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#5F5A54">Healthcare with compassion. Hope within reach.</text>
+  <text x="72" y="540" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#8A847C">Kupwara, Jammu &amp; Kashmir</text>
+</svg>
