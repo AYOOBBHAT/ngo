@@ -28,10 +28,10 @@ export function About() {
               <strong className="font-semibold text-foreground">
                 {org.name}
               </strong>{" "}
-              is a charitable health-focused trust based in{" "}
-              {org.locationShort}. The foundation exists to advance
-              compassionate healthcare and community support for people who need
-              it most.
+              is a charitable trust based in{" "}
+              {org.locationShort}. We offer healthcare, education and support
+              for families who need it most — through focused assistance across
+              our areas of support.
             </p>
             <p className="mt-5 text-base leading-relaxed text-muted">
               Registration documents identify the organisation as a trust, with
@@ -53,7 +53,7 @@ export function About() {
               </p>
             </div>
             <Link
-              href="/#purpose"
+              href="/#our-work"
               className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-accent transition-colors hover:text-accent-hover"
             >
               Learn more

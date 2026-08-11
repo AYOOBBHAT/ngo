@@ -15,8 +15,8 @@ export function Healthcare() {
           <div className="relative order-2 overflow-hidden rounded-[2rem] border border-border shadow-[var(--shadow-md)] lg:order-1">
             <div className="relative aspect-[4/5] sm:aspect-[5/6]">
               <Image
-                src="/images/healthcare.jpg"
-                alt="Quiet healthcare environment focused on patient dignity — replace with foundation photography"
+                src="/images/service-cancer.jpg"
+                alt="Compassionate healthcare environment — replace with foundation photography"
                 fill
                 loading="lazy"
                 sizes="(max-width: 1024px) 100vw, 48vw"
@@ -25,25 +25,24 @@ export function Healthcare() {
             </div>
           </div>
 
-          <div className="order-1 lg:order-2">
-            <p className="eyebrow mb-4">Healthcare</p>
+          <div className="order-1 lg:order-2" id="service-cancer">
+            <p className="eyebrow mb-4">Healthcare &amp; cancer patient support</p>
             <h2
               id="healthcare-heading"
               className="font-display text-4xl tracking-tight text-foreground sm:text-5xl lg:text-[3.25rem] lg:leading-[1.1]"
             >
-              Healthcare should reach everyone.
+              Support through serious health challenges.
             </h2>
             <p className="mt-6 max-w-md text-base leading-relaxed text-muted sm:text-lg">
-              Accessible care, offered with compassion and dignity, strengthens
-              community wellbeing. The foundation works to support people who
-              need healthcare assistance — without reducing anyone to a
-              statistic or a slogan.
+              Healthcare assistance is one part of our wider work. We stand with
+              people who need healthcare support — including cancer patients and
+              their families during challenging periods of treatment and care.
             </p>
             <ul className="mt-8 space-y-3 text-sm text-foreground sm:text-[0.9375rem]">
               {[
-                "Accessibility to care and support",
+                "Healthcare support with dignity",
+                "Cancer patient and family support",
                 "Compassion at the centre of every interaction",
-                "Dignity for every person seeking help",
                 "Community wellbeing as a shared responsibility",
               ].map((item) => (
                 <li key={item} className="flex items-start gap-3">
@@ -56,12 +55,16 @@ export function Healthcare() {
               ))}
             </ul>
             <p className="mt-6 text-sm text-muted-soft">
-              {/* Content guard: no invented medical services */}
-              Specific medical services and treatment programmes will be listed
-              here once supplied by the foundation.
+              Support is offered as assistance during difficult periods. This
+              does not mean the foundation provides medical treatment, hospital
+              services, medicines, or guaranteed financial amounts unless
+              separately confirmed.
             </p>
-            <div className="mt-8">
-              <Button href="/#get-involved" size="lg">
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <Button href="/#get-support" size="lg">
+                Get Support
+              </Button>
+              <Button href="/#donate" variant="secondary" size="lg">
                 Support Healthcare
               </Button>
             </div>

@@ -1,10 +1,11 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { Button } from "@/components/ui/Button";
 import { AnimatedText } from "@/components/motion/AnimatedText";
-import { org } from "@/content/site";
+import { org, services } from "@/content/site";
 
 export function Hero() {
   const reduceMotion = useReducedMotion();
@@ -12,7 +13,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden grain pt-24 pb-14 md:pt-28 md:pb-20 lg:pb-24"
+      className="relative overflow-hidden grain pt-24 pb-10 md:pt-28 md:pb-12 lg:pb-14"
       aria-labelledby="hero-heading"
     >
       <div className="container-site">
@@ -29,12 +30,12 @@ export function Hero() {
             <AnimatedText
               as="h1"
               id="hero-heading"
-              className="font-display text-[2.6rem] leading-[1.08] tracking-[-0.03em] text-foreground sm:text-5xl lg:text-[3.5rem] xl:text-[3.75rem]"
+              className="font-display text-[2.35rem] leading-[1.1] tracking-[-0.03em] text-foreground sm:text-[2.75rem] lg:text-[3.35rem] xl:text-[3.5rem]"
               delay={reduceMotion ? 0 : 0.12}
             >
-              Compassion in action.
-              <span className="mt-1 block text-accent">
-                Healthcare with purpose.
+              Healthcare, education and support{" "}
+              <span className="text-accent">
+                for families who need it most.
               </span>
             </AnimatedText>
 
@@ -43,35 +44,45 @@ export function Hero() {
               className="mt-6 max-w-md text-base leading-relaxed text-muted sm:text-lg"
               delay={reduceMotion ? 0 : 0.22}
             >
-              Syeda Memorial Charitable Health Foundation is a charitable trust
-              based in Kupwara, Jammu &amp; Kashmir — committed to serving
-              communities and advancing healthcare initiatives with dignity and
-              care.
+              A charitable trust in Kupwara, Jammu &amp; Kashmir — helping
+              widows and single-parent families, persons with disabilities,
+              children in education, cancer patients and families facing
+              marriage-related hardship.
             </AnimatedText>
 
             <AnimatedText
               as="div"
               className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center"
-              delay={reduceMotion ? 0 : 0.32}
+              delay={reduceMotion ? 0 : 0.3}
             >
-              <Button href="/#get-involved" size="lg">
-                Support Our Work
+              <Button href="/#our-work" size="lg">
+                Our Areas of Support
               </Button>
-              <Button href="/#about" variant="secondary" size="lg">
-                Learn About Us
+              <Button href="/#donate" variant="secondary" size="lg">
+                Support Our Work
               </Button>
             </AnimatedText>
 
             <AnimatedText
-              as="p"
-              className="mt-8 inline-flex items-center gap-2 text-sm text-muted"
-              delay={reduceMotion ? 0 : 0.4}
+              as="div"
+              className="mt-8"
+              delay={reduceMotion ? 0 : 0.38}
             >
-              <span
-                className="inline-block h-1.5 w-1.5 rounded-full bg-accent"
-                aria-hidden
-              />
-              Serving communities in Kupwara, Jammu &amp; Kashmir
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-muted-soft">
+                How we help
+              </p>
+              <ul className="flex flex-wrap gap-2">
+                {services.map((service) => (
+                  <li key={service.id}>
+                    <Link
+                      href={service.href}
+                      className="inline-flex rounded-full border border-border bg-surface/80 px-3 py-1.5 text-xs text-muted transition-colors hover:border-accent/25 hover:bg-accent-soft/60 hover:text-foreground"
+                    >
+                      {service.navLabel}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </AnimatedText>
           </div>
 
@@ -87,17 +98,20 @@ export function Hero() {
           >
             <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-border shadow-[var(--shadow-md)] sm:aspect-[5/6] lg:aspect-[4/5]">
               <Image
-                src="/images/hero.jpg"
-                alt="Healthcare professional providing compassionate care — replace with foundation photography"
+                src="/images/featured-support.jpg"
+                alt="Community support and care — replace with foundation photography"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 46vw"
                 className="object-cover"
               />
               <div
-                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent"
+                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"
                 aria-hidden
               />
+              <p className="absolute bottom-5 left-5 right-5 text-sm text-white/90 sm:bottom-6 sm:left-6 sm:right-6">
+                Serving communities in Kupwara, Jammu &amp; Kashmir
+              </p>
             </div>
             <div
               className="pointer-events-none absolute -inset-6 -z-10 rounded-[2.5rem] bg-accent-soft/50 blur-2xl"
