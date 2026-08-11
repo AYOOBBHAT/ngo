@@ -62,17 +62,16 @@ export function About() {
           </div>
         </div>
 
-        <div className="mt-12 overflow-hidden rounded-[2rem] border border-border shadow-[var(--shadow-md)] md:mt-16">
-          <div className="relative aspect-[16/9] md:aspect-[21/9]">
-            <Image
-              src="/images/about.jpg"
-              alt="Mountain landscape reflecting the foundation’s home region — replace with local photography"
-              fill
-              loading="lazy"
-              sizes="100vw"
-              className="object-cover"
-            />
-          </div>
+        <div className="mt-12 overflow-hidden rounded-[2rem] border border-border bg-white shadow-[var(--shadow-md)] md:mt-16">
+          <Image
+            src="/images/about.png"
+            alt="Children holding a sign that reads Together We Can Create a Better Tomorrow"
+            width={1600}
+            height={900}
+            loading="lazy"
+            sizes="100vw"
+            className="h-auto w-full"
+          />
         </div>
       </div>
     </SectionReveal>

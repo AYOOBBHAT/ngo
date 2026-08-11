@@ -5,7 +5,7 @@ Replace these files with official photography from Syeda Memorial Charitable Hea
 | File | Suggested subject |
 |------|-------------------|
 | `hero.jpg` | Compassionate healthcare / community care |
-| `about.jpg` | Kupwara / Kashmir landscape or local community |
+| `about.png` | Foundation campaign / community visual |
 | `healthcare.jpg` | Healthcare environment |
 | `people.jpg` | People-focused care moments |
 | `care.jpg` | Clinical / care setting |
